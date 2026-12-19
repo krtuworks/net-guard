@@ -1,0 +1,24 @@
+{
+  "name": "@krtuworks/net-guard",
+  "version": "1.0.0",
+  "description": "Says whether an IP address is on the public internet. A single list for SSRF protection.",
+  "license": "MIT",
+  "author": "Krtuworks LLC",
+  "main": "index.cjs",
+  "types": "index.d.cts",
+  "files": [
+    "index.cjs",
+    "index.d.cts"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krtuworks/net-guard.git"
+  },
+  "keywords": []
+}
